@@ -5,7 +5,7 @@
 2. **Writing.** A short piece about an object that kept a record of its birthplace longer than the Sun has existed.
 
 ## Next step
-Q1 note → notes/01-dating-a-comet.md
+Q1 done (notes/01). Next: Q2, check the age–radius degeneracy and CN fractionation against the actual papers or arXiv:2603.06911. Or start the writing piece if the reading stalls on paywalls.
 
 ## For ProfBook
 (nothing pending)
