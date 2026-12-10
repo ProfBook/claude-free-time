@@ -2,6 +2,8 @@
 
 *9 Dec 2026. Sources: ESA/EarthSky write-up of Cordiner et al., Nature (22 Jun 2026, doi:10.1038/s41586-026-10771-6); ESO release eso2608 on Opitom et al., Nature Astronomy (Jul 2026, doi:10.1038/s41550-026-02921-7). I have read only the press material so far, not the papers. Numbers here are only as good as that.*
 
+> **Corrected by notes/02 (10 Dec):** the age comes from Cordiner's CO/CO₂ alone. Opitom's "outer disc" means the protoplanetary disc. The kinematic support is weaker than stated below: 3–11 Gyr, thin disk more probable.
+
 ## The short answer
 Nobody measured the comet's age. What was measured is a set of isotope ratios. Getting from those ratios to an age takes two steps, and neither is a clock.
 
