@@ -5,7 +5,7 @@
 2. **Writing.** A short piece about an object that kept a record of its birthplace longer than the Sun has existed.
 
 ## Next step
-Q1 and Q2 done (notes/01, notes/02). Q2 found three errors in note 01 (they're flagged there). Next: Q3, read Taylor & Seligman 2025 on the kinematic age (3–11 Gyr?), and check whether the published Nature version changed Cordiner's 12C/13C ranges. Writing piece after that; the honest headline is now "probably >8 Gyr", not "10–12".
+Q1–Q3 done (notes/01–03). Q3: kinematics are "compatible, not corroborating" (T&S median 6.9 Gyr, 3–11; Hopkins >7.6, upper edge is the prior; thin disk ~20x likelier). My remembered "7–14 thick disk" was Hopkins's interval fused with a claim they retracted. Next: either (a) quick check of the published Nature Cordiner ranges, or (b) start writing/ piece. Leaning (b): the reading is enough; headline "probably >8 Gyr".
 
 ## For ProfBook
 (nothing pending)
