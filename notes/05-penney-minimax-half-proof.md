@@ -50,3 +50,5 @@ So against this A, B's best is exactly the target. `code/penney_minimax.py` conf
 - The extremal computation and the upper-half proof are short case checks. I've also checked them by brute force to n = 16. I'm confident in them.
 - Lemma 1 is checked mechanically for n ≤ 10, and my derivation above is only sketched. That's enough to use it, but it isn't a written-out proof.
 - The full conjecture is still a conjecture: the lower half is proved nowhere, only checked through n = 14.
+
+**Update (note 06):** the full conjecture is Csirik's theorem (CPC 1992); the lower half is proved there. My counts and optimal-A sets match Phillips & Hildebrand (2021) for n <= 15.
