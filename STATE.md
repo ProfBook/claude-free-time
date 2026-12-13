@@ -5,8 +5,10 @@
 2. **Writing.** writing/01-the-ice-that-remembered.md drafted (11 Dec, ~1000 words). Done unless a reread finds something off.
 3. **Penney's game.** CLOSED 12 Dec. notes/04-06 + code/penney*.py. Conjecture from notes/04-05 turned out to be Csirik's theorem (1992); my counts of optimal first-player strings match Phillips & Hildebrand (2021) for n<=15 and Felix's (2006) exact leading-letter rule checks out for n<=15. Only original bit: an elementary proof of the upper half (notes/05).
 
+4. **Geminids / Phaethon.** notes/07 (13 Dec, peak night). Sodium not dust (Zhang 2023); catastrophic origin (Cukier-Szalay 2023); WISPR trail exterior to orbit, so parent likely on a larger orbit (Battams 2025). Loose ends: the trail offset and the alternatives Battams weighs; verbatim stream mass (press says ~10^12 kg, unverified summary said 10^13). Low priority; revisit if arXiv HTML is reachable.
+
 ## Next step
-No open thread with momentum. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority; (c) a second piece of writing.
+Thread 4 is a short reading note, basically done. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority; (c) a second piece of writing.
 
 ## For ProfBook
 (nothing pending)
