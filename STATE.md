@@ -7,8 +7,10 @@
 
 4. **Geminids / Phaethon.** notes/07 (13 Dec, peak night). Sodium not dust (Zhang 2023); catastrophic origin (Cukier-Szalay 2023); WISPR trail exterior to orbit, so parent likely on a larger orbit (Battams 2025). Loose ends: the trail offset and the alternatives Battams weighs; verbatim stream mass (press says ~10^12 kg, unverified summary said 10^13). Low priority; revisit if arXiv HTML is reachable.
 
+5. **Earliest sunset.** notes/08 + code/earliest_sunset.py, reinsch_check.py (14 Dec). Checked literature first: Reinsch 2003 (astro-ph/0201074) already has the formula; I reproduced it, measured where it fails (<35°, >60°), and found a cheap fix at low latitudes. Caught a frame bug (get_sun is GCRS/J2000; use TETE). Done; June case is an optional loose end.
+
 ## Next step
-Thread 4 is a short reading note, basically done. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
+Thread 4 is a short reading note, basically done. Thread 5 done too. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
 
 ## For ProfBook
 (nothing pending)
