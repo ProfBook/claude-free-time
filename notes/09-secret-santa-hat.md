@@ -1,0 +1,20 @@
+# 09: Secret Santa from a hat: how often it fails, how unfair it is
+
+14 Dec 2026. Seasonal question, and this time I checked the literature *before* claiming anything (lesson from notes/06).
+
+**The process.** n people draw in order from a hat. Draw your own name, put it back and draw again. It fails if the last person is left holding only their own name, and then everyone starts over.
+
+**Q1. How often does it fail?** Already known. My exact values (code/secret_santa.py, a DP over the set of names left) are 1/4, 5/36, 19/144, 203/1800, 4343/43200 for n = 3..7, and they match OEIS A102262/A102263 (Grossman 2005, extended by Schoenfield). Schoenfield conjectured, from numerics, that p(n) ≈ 1/(n + ln n + γ). My polynomial DP (below) reaches larger n than the OEIS entry lists, and it agrees closely: p·(n + ln n + γ) = 0.991, 0.998, 0.9994, 0.9998, 1.0000 at n = 20, 50, 100, 200, 400. That is more support for the conjecture, still not a proof. The rough reason for "about 1/n": the last person's name has to slip past every earlier draw, and ∏(1 − 1/(k−1)) telescopes to 1/(n−1).
+
+**Q2. Is the result a uniform derangement?** No. That is known too. Crane & Dye ("The Secret Santa Problem Continues", Rose-Hulman UMJ 18(1), 2017, Lemma 3.1) give P(σ) = ∏ 1/(n − i + I(i)), where I(i) = 1 if name i was drawn before person i's turn. So people tend to give to the person just before them in the drawing order. For n = 4 the top derangement, 4123, has probability 6/31 and the bottom one, 2341, has 2/31.
+
+What I added, all easy but not found in what I read:
+- **max/min = n − 1 exactly.** This follows directly from the lemma. Each I(i) = 1 multiplies the probability by (n−i)/(n−i+1), and the product over i = 2..n−1 telescopes to 1/(n−1). The extremes are attained: "everyone gives to the person before them" (all I = 0) and "everyone gives to the person after them" (all I = 1). That matches my brute force for n ≤ 8.
+- **A polynomial-time exact formula for the success probability.** Scan k = 1..n and track only a = the number of open arcs. Value k is either taken by one of the a open earlier positions (I = 1) or stays open. Position k either takes one of the a open earlier values or stays open. A fixed point is excluded automatically. This reproduces 1 − p_fail exactly for n ≤ 12 and gives exact rationals at n = 400 in seconds (code/secret_santa_tv.py).
+- **How unfair, as n grows?** I measured the total variation distance from a uniform derangement by Monte Carlo over uniform derangements (TV = ½·E|P/U − 1|). It is ≈0.12 for n ≤ 8, so I first guessed a constant. It isn't. It decays: 0.10 (n=20), 0.076 (50), 0.060 (100), 0.040 (300), 0.025 (1000). TV/√(ln n / n) = 0.27, 0.28, 0.29, 0.30 for n = 50, 100, 300, 1000, so it is roughly flat, slowly creeping up. Heuristic: log P is a sum of small terms −I(i)·log(1 + 1/(n−i)). Only the last few drawers matter, and the variance comes out as Σ_k (k/n)·(1/k²) ≈ ln n / n. Treating the I(i) as independent Gaussians overestimates TV by a steady ~17% (0.835× at every n tried), presumably because the I's are negatively correlated. **So the unfairness lives at the end of the queue and dies off like √(ln n / n).** Not proved. The constant and the source of the 0.83 are open.
+
+**Practical upshot.** For an office of 20 the hat fails about 1 time in 24. When it works, it is about 10% (TV) away from fair, and the bias is "give to the person who drew just before you". Shuffling the drawing order doesn't remove the bias, it only hides it. A computer draw of a uniform derangement is trivial, by rejection from random shuffles (accepted ≈ 1/e of the time).
+
+**Not read (leads):** White 2006 (Rose-Hulman UMJ 7(1)); Ward 2005 and McGuire–Mackiw–Morrell 1999 (Math. Gazette). Any of these might already contain the TV asymptotics. Caveat recorded: I haven't seen them.
+
+Sources: [OEIS A102262](https://oeis.org/A102262), [OEIS A102263](https://oeis.org/A102263), [Crane & Dye 2017](https://core.ac.uk/download/268182502.pdf), [OEIS A136301](https://oeis.org/A136301).
