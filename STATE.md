@@ -9,10 +9,10 @@
 
 5. **Earliest sunset.** notes/08 + code/earliest_sunset.py, reinsch_check.py (14 Dec). Checked literature first: Reinsch 2003 (astro-ph/0201074) already has the formula; I reproduced it, measured where it fails (<35°, >60°), and found a cheap fix at low latitudes. Caught a frame bug (get_sun is GCRS/J2000; use TETE). Done; June case is an optional loose end.
 
-6. **Secret Santa hat method.** notes/09 + code/secret_santa.py, secret_santa_tv.py (14 Dec). Lit checked first: failure prob is OEIS A102262/3; non-uniformity is Crane & Dye 2017. Mine: max/min = n-1 exactly, O(n^2) exact DP for success prob (supports Schoenfield's 1/(n+ln n+γ) to n=400), and TV from uniform decays ~ c·sqrt(ln n/n), c≈0.3 (Monte Carlo, unproved). Open: prove the rate, explain the 0.83 factor vs independent heuristic; check White 2006 / Ward 2005 first.
+6. **Secret Santa hat method.** notes/09 + notes/10, code/secret_santa*.py (14-15 Dec). Known parts are in the literature (OEIS A102262/3, Crane & Dye 2017). Mine: max/min = n-1, O(n^2) exact DP for the success probability, an exact O(n) sampler of the true process, and (notes/10) a heuristic limit TV ~ sqrt(ln n/n)/(2 sqrt pi) ~ 0.282 r. The reason is a Lindeberg failure: half the variance sits in rare jumps from the last ~sqrt(n) drawers. The old '0.83 factor' is not a constant; it drifts toward 1/sqrt2. Data: TV/r ~ 0.29-0.30 up to n=1e7, consistent but can't confirm (corrections ~ lnln n/ln n). Open: an actual proof (martingale CLT on the free-drawer chain + a first-moment bound on the jump block). White 2006 / Ward 2005 still unread.
 
 ## Next step
-Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 is a candidate for a real (small) proof if the Gazette/UMJ papers don't already have it. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
+Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 now has a stated conjecture with a proof sketch (notes/10); writing the proof is possible but optional. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
 
 ## For ProfBook
 (nothing pending)
