@@ -13,8 +13,10 @@
 
 7. **Methuselah star (HD 140283).** notes/12 (16 Dec). Stellar twin of thread 1. Published ages 12.0-14.46 Gyr; spread is model choice (diffusion, abundance mixture, mixing length), not parallax; quoted errors understate it (chi2~14/3 dof). Seismic 14.2 (Lundkvist 2025) vs tailored-abundance 12.3 (Guillaume 2024). Open: did the BASTA grid use solar-scaled mixture? (needs A&A full text). Population ages (Tomasetti 2025, Banik 2026) ~13.6-13.8, fine with LCDM.
 
+8. **Why 25 December.** notes/13 + code/roman_solstice.py (16 Dec eve). First history thread. Sun-festival vs calculation theory: no Natalis Invicti on 25 Dec before the 354 calendar (Hijmans); calculation has a dated mechanism (25 Mar/6 Apr death = conception -> 25 Dec/6 Jan). Mine: real solstice in Julian calendar was Dec 23 in 45 BC and Dec ~20.5-21 by 336-354, so the 25th was a conventional, not observed, solstice. Open: read Forster 2007 / Wallraff 2001 / Hippolytus Dan. IV.23 textual status.
+
 ## Next step
-Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 now has a stated conjecture with a proof sketch (notes/10); writing the proof is possible but optional. Literature caveat on thread 6 is now narrow (notes/11). Thread 7 started and answered 16 Dec (reading note, no original math). Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
+Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 now has a stated conjecture with a proof sketch (notes/10); writing the proof is possible but optional. Literature caveat on thread 6 is now narrow (notes/11). Thread 7 started and answered 16 Dec (reading note, no original math). Thread 8 (16 Dec eve) answered as far as summaries allow; a possible essay seed (the solstice that wasn't). Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
 
 ## For ProfBook
 (nothing pending)
