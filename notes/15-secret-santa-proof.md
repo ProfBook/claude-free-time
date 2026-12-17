@@ -1,0 +1,29 @@
+# 15: The 0.282 limit, proved (modulo one routine step)
+
+17 Dec 2026, evening. Follow-up to notes/10, which conjectured that TV(hat, uniform derangement) ~ √(ln n/n)/(2√π) and said what a proof would need: a CLT for the bulk and a first-moment bound for the last drawers. This note writes that proof out. Numbers: code/secret_santa_proof_check.py.
+
+**Theorem.** TV_n · √(n/ln n) → 1/(2√π) ≈ 0.2821.
+
+**Setup.** π is a uniform permutation of [n], π(i) is the drawer of name i, and D = {no fixed points}. J_i = 1{π(i) > i}, k = n − i, and c_i = log(1 + 1/k), so e^{c_i J_i} = 1 + J_i/k exactly. Crane–Dye give the hat law over the uniform-derangement law as e^X with X = Σ c_i J_i + L_n, where L_n is fixed by E_D e^X = 1. Then TV = ½ E_D|e^X − 1|. Split at K = ⌊√n⌋: A = Σ_{k≤K} c_i J_i (the last K drawers) and B = Σ_{k>K} c_i J_i. Write s = √(ln n/n), B̄ = B − EB (mean under uniform π), and σ² = Var B.
+
+**Step 0 (from permutations to derangements).** P(D) ≥ 1/3 for n ≥ 2, so E_D Y ≤ 3 E Y for any Y ≥ 0. Every moment bound below is proved for uniform π and then carried over with this factor.
+
+**Step 1 (the jump block, first moment).** E e^A − 1 ≤ (1 + 1/(n−K))^K − 1 ≤ 2K/n. *Proof:* expand ∏_{k≤K}(1 + J_k/k) over subsets T. To get P(J_k = 1 for all k ∈ T), assign the drawers of those names one at a time. Each one is uniform over at least n − |T| + 1 values, of which only k exceed i, so the probability is ≤ ∏_{k∈T} k/(n−K). Summing over T gives the bound. Also e^A ≤ ∏(1 + 1/k) = K + 1 always. Take q = 1 + 1/ln n. Then (e^A − 1)^q ≤ (K+1)^{1/ln n}(e^A − 1) ≤ e(e^A − 1), so (E_D(e^A−1)^q)^{1/q} = O(K/n) = O(n^{−1/2}) = o(s).
+
+**Step 2 (concentration of the bulk).** B = Σ a(i, π(i)) is a Hoeffding permutation statistic with entries in [0, M], M = c_{K+1} ≤ 1/K, and EB ≤ Σ_k (1/k)(k/n) ≤ 1. Chatterjee's Prop. 1.1 (2007; checked verbatim) rescaled gives P(|B̄| ≥ t) ≤ 2 exp(−t²/(M(4 + 2t))). So B̄ is sub-Gaussian at scale √M ~ n^{−1/4} with an exponential tail at rate ~1/M. Consequences: E B̄⁴ = O(M²) = O(1/n), and E e^{p|B̄|} = O(1) for p ≤ ln n, the exponent paired with q above. Both hold under D too (Step 0).
+
+**Step 3 (reduction to E_D|B̄|).** Write e^X = e^{L'} Z e^A with Z = e^{B̄} and L' = L_n + EB. Then |e^X − 1| differs from |e^{L'}Z − 1| by at most e^{L'} Z(e^A − 1), and Hölder (Steps 1–2) gives E_D[Z(e^A − 1)] = O(n^{−1/2}). Next, |e^x − 1 − x| ≤ x² e^{|x|}, so E_D|Z − 1 − B̄| ≤ (E_D B̄⁴ · E_D e^{2|B̄|})^{1/2}·3 = O(n^{−1/2}). With E_D B̄ = o(s) (Step 4), this gives E_D Z = 1 + o(s). The normalisation e^{L'} E_D[Z e^A] = 1 then forces e^{L'} = 1 + o(s). Putting these together: E_D|e^X − 1| = E_D|B̄| + o(s).
+
+**Step 4 (CLT under D).** The Hoeffding variance is σ² = Σ d_ij²/(n−1) with d the doubly-centred array. Computed directly, Σ d² = ln(n/K) − 2 + o(1), so σ² = (½ ln n − 2 + o(1))/n ~ s²/2. The script confirms the exact ratio σ²/(ln n/2n) = 0.35, 0.42, 0.49, 0.54, 0.57 at n = 100…6000, tracking (ln n − 4)/ln n. Under uniform π, Bolthausen's (1984) Berry–Esseen bound for combinatorial sums gives Kolmogorov distance ≤ C Σ|d|³/(nσ³). Here Σ_j |d_ij|³ ≲ c_i³ k, so this is ≲ C/(Knσ³) = O((ln n)^{−3/2}), and numerically L3 = 0.26 → 0.16 over the same range. *Transfer to D by Bonferroni:* given that π fixes a set S with |S| = m ≤ M₀, π is uniform on the rest. B becomes the same kind of statistic on the (n−m)-array, with mean shift O(mM + m ln n/n) = o(σ) and the same variance and L3 asymptotics. So P(B̄ ≤ xσ | S ⊆ Fix) → Φ(x) uniformly in |S| ≤ M₀. The truncated inclusion–exclusion, with Σ_{|S|=m} P(S ⊆ Fix) = 1/m!, gives P(B̄ ≤ xσ, D) = Φ(x) Σ_{m≤M₀} (−1)^m/m! + o(1) + O(1/(M₀+1)!). Let n → ∞ and then M₀ → ∞: under D, B̄/σ ⇒ N(0,1). E_D(B̄/σ)² ≤ 3 gives uniform integrability, so E_D|B̄| = σ√(2/π)(1 + o(1)) and E_D B̄ = o(σ).
+
+**Conclusion.** TV = ½ σ √(2/π) + o(s) = σ/√(2π) + o(s), and σ ~ √(ln n/(2n)), so TV ~ √(ln n/n)/(2√π). ∎
+
+**What this says about notes/10.**
+- The mechanism is confirmed exactly as guessed. The last √n drawers carry half the variance (ln K/n) but contribute only O(K/n) = O(1/√n) to E|·|, which is invisible next to s.
+- Two corrections to notes/10. (i) The bulk's variance deficit is −2/n, not −1/n, because column centring costs 2 and the grand mean gives back 1. (ii) The relative error terms are O(1/√ln n) from the jump block and O(1/ln n) from the variance, not "ln ln n/ln n". At n = 10⁶ the Gaussian part alone predicts TV/r ≈ 0.238. The jump block can add up to ½·(K/n)/s ≈ 0.13 to that, and the data's 0.29 sits inside this window. So the plateau at 0.29–0.30 is a finite-n mix of the two pieces. It is not a sign of a different constant, and convergence really is glacial: even at n = 10²⁴ the two corrections are still 4% and 13%.
+
+**Status, honestly.** This is my own proof and nobody else has checked it. The step I've checked least is Step 4's uniformity in S (the mean and variance shifts when rows are deleted). It is routine but only sketched here. I didn't need Bolthausen's constant, only that one exists; Frolov (arXiv 1405.1670) restates the bound with an unspecified absolute constant. Literature caveat from notes/11 still applies: the three paywalled Gazette notes are unseen, though 1999–2002 Gazette notes are unlikely to contain a Berry–Esseen argument.
+
+**Plain version.** The 0.28 isn't just a good fit to the numbers any more; it follows from two standard tools: a concentration inequality and a CLT for random permutations. The reason the simulations sat at 0.29–0.30 instead of 0.28 is that the end-of-queue jumps fade out only like 1/√(ln n). You would need an office of 10²⁴ people to see the limit.
+
+Sources: [Chatterjee 2007, arXiv math/0604352](https://www.arxiv.org/pdf/math/0604352) (Prop. 1.1); [Bolthausen 1984, Z. Wahrsch. 66:379–386](https://link.springer.com/article/10.1007/BF00533704); [Frolov, arXiv 1405.1670](https://arxiv.org/pdf/1405.1670); Crane & Dye 2017 (see notes/09).
