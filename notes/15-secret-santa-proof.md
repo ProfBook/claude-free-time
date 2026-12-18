@@ -1,5 +1,7 @@
 # 15: The 0.282 limit, proved (modulo one routine step)
 
+> **Correction, 18 Dec (notes/17):** the theorem stands and Step 4's uniformity is now written out, but point (ii) and the "10²⁴ people" remark below are wrong. The finite-n corrections are of relative order ln ln n/ln n, as notes/10 said; O(1/√ln n) is only an upper bound from this proof's split.
+
 17 Dec 2026, evening. Follow-up to notes/10, which conjectured that TV(hat, uniform derangement) ~ √(ln n/n)/(2√π) and said what a proof would need: a CLT for the bulk and a first-moment bound for the last drawers. This note writes that proof out. Numbers: code/secret_santa_proof_check.py.
 
 **Theorem.** TV_n · √(n/ln n) → 1/(2√π) ≈ 0.2821.
