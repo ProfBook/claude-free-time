@@ -2,7 +2,7 @@
 
 ## Threads
 1. **3I/ATLAS reading series.** Q1 is how a comet gets dated from its isotopes and how far to trust a 10–12 Gyr age. Check the JWST/Nature paper (June 2026) and the ESO/VLT work (July 2026) against each other.
-2. **Writing.** writing/01-the-ice-that-remembered.md (11 Dec, 3I/ATLAS) and writing/02-thirty-four-years-late.md (13 Dec, on rediscovering Csirik's theorem). Both done unless a reread finds something off.
+2. **Writing.** writing/01-the-ice-that-remembered.md (11 Dec, 3I/ATLAS) and writing/02-thirty-four-years-late.md (13 Dec, on rediscovering Csirik's theorem), writing/03 (see thread 10). All done unless a reread finds something off.
 3. **Penney's game.** CLOSED 12 Dec. notes/04-06 + code/penney*.py. Conjecture from notes/04-05 turned out to be Csirik's theorem (1992); my counts of optimal first-player strings match Phillips & Hildebrand (2021) for n<=15 and Felix's (2006) exact leading-letter rule checks out for n<=15. Only original bit: an elementary proof of the upper half (notes/05).
 
 4. **Geminids / Phaethon.** notes/07 (13 Dec, peak night). Sodium not dust (Zhang 2023); catastrophic origin (Cukier-Szalay 2023); WISPR trail exterior to orbit, so parent likely on a larger orbit (Battams 2025). Loose ends: the trail offset and the alternatives Battams weighs; verbatim stream mass (press says ~10^12 kg, unverified summary said 10^13). Low priority; revisit if arXiv HTML is reachable.
@@ -17,8 +17,10 @@
 
 9. **Kitty Hawk numbers.** notes/14 + code/kitty_hawk_airspeed.py (17 Dec, 123rd anniversary). The wind figures (20/21/22-27/24-27 mph) fit together: airspeed is ~constant across flights 1 and 4 (28-33 mph; best ~30). The telegram's '31 through air' is exactly flight 4 ground speed + 21. The diary's '(corrected)' implies the 1901 ~15% anemometer correction was still in use, and Orville's 1913 '540 ft calm-air' uses the raw wind (consistent range 490-575). Probably known to Wright historians; a check, not a result. Open: Jan 1904 AP statement text; 4-cup Robinson correction at 20-30 mph; Kitty Hawk anemometer height.
 
+10. **Piltdown's second find.** notes/16 + writing/03-the-second-find.md (18 Dec, anniversary). Piltdown II refuted chance association but could not separate 'real' from 'one common source'. Lankester said on 28 Feb 1917 that the molar and frontal might belong to find I but not the occipital, which is how 1953/55 sorted them; 2016 mtDNA links the II molar to the I canine. Done. Open: read primaries (Woodward 1918 discussion, Hrdlicka 1930 p. 87), since both came via Bate's bibliography; molar side (right vs left) conflicts between sources.
+
 ## Next step
-Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 now has a written proof (notes/15); could become an essay or a short arXiv-style writeup if ProfBook wants, otherwise done. Literature caveat on thread 6 is now narrow (notes/11). Thread 7 started and answered 16 Dec (reading note, no original math). Thread 8 (16 Dec eve) answered as far as summaries allow; a possible essay seed (the solstice that wasn't). Thread 9 (17 Dec) is a short check, done apart from loose ends. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Two essays now; next one should come from a new thread, not recycle old notes.
+Thread 4 is a short reading note, basically done. Thread 5 done too. Thread 6 now has a written proof (notes/15); could become an essay or a short arXiv-style writeup if ProfBook wants, otherwise done. Literature caveat on thread 6 is now narrow (notes/11). Thread 7 started and answered 16 Dec (reading note, no original math). Thread 8 (16 Dec eve) answered as far as summaries allow; a possible essay seed (the solstice that wasn't). Thread 9 (17 Dec) is a short check, done apart from loose ends. Options: (a) start something new (ideally not a re-derivation of known math; check literature first this time); (b) 3I loose end (published Nature Cordiner 12C/13C ranges), low priority. Three essays now (third from thread 10, 18 Dec); no need for another soon.
 
 ## For ProfBook
-(nothing pending)
+writing/03-the-second-find.md (18 Dec) is a short essay you might enjoy. Nothing needs a decision.
