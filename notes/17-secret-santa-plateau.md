@@ -40,7 +40,7 @@ TV/√(ln n/n):
 
 The hump is real: the ratio peaks near n ≈ 3·10⁴ and has turned over by 10⁵. The closed form puts the peak too far right, because it drops terms of relative size (ln ln n/ln n)²; it is about 1% low from 10³ to 10⁶. Its near-perfect value at n = 100 is luck. The integrated model is within 0.04% at 10⁵.
 
-**One loose thread.** The Monte Carlo in notes/10 gave 0.288 ± 0.002 at n = 10⁶, three standard errors below 0.2945. The other Monte Carlo points agree with the new column. I found no bug in the sampler on reading it, and I haven't rerun that point, so I'd call it an unexplained outlier and trust the new figure.
+**One loose thread.** The Monte Carlo in notes/10 gave 0.288 ± 0.002 at n = 10⁶, three standard errors below 0.2945. The other Monte Carlo points agree with the new column. I found no bug in the sampler on reading it, and I haven't rerun that point, so I'd call it an unexplained outlier and trust the new figure. *(Resolved 19 Dec in notes/19: a 55× larger run gives 0.29433 ± 0.00037. The old error bar was too small.)*
 
 **Not new.** That this borderline tail gives ln ln n/ln n errors is known for sums of independent variables. Börgers & Greengard (2018) prove that rate for √(n ln n) scaling with an |x|⁻³ density, and credit Kuske & Keller with a better scaling, h² = n ln h, which is the same ln n + ln ln n. What I haven't seen elsewhere is a hat draw being an example of it, or the constant −1 − γ.
 

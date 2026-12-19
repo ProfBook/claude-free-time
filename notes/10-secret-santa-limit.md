@@ -24,6 +24,8 @@ and **not** the 0.399·√(ln n/n) that a Gaussian with the full variance would 
 
 (Sample sizes: 4·10⁴ down to 5·10³; 1.6·10⁴ at 10⁶ (an earlier 4·10³ run gave 0.292 ± 0.004); 2.5·10³ at 10⁷.)
 
+*(Added 19 Dec: the large-n error bars are too small, because short runs miss the rare jumps. The 10⁶ value is really 0.2945; see notes/19.)*
+
 (b) A model with the last 20√n drawers exact (as independent Bernoullis) and the rest Gaussian with the exact correlated variance. It runs 3% high at 10⁵ and 10⁶ (true 0.296 and 0.288, model 0.305 and 0.298), but it reaches further: TV/r = 0.305, 0.298, 0.295, 0.294 at n = 10⁵, 10⁶, 10⁷, 10⁸ (±0.001). Meanwhile the full-variance Gaussian climbs 0.361 → 0.372 on its way to 0.399.
 
 So the data are flat at ≈0.29–0.30 up to 10⁷, with a slow downturn in the model. That fits a limit of 0.282 approached from above at a ln ln n/ln n rate. It **can't confirm** the limit numerically: n = 10⁸ is still 4% away. The full-variance alternative (0.399) is clearly ruled out.
